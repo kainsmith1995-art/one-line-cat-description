@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+import os
+
+LINE = "A grey tabby who yowls at the fridge at 2 a.m., then licks the condensation off one beer bottle like it's his tax."
+
+def main():
+    out = os.environ.get("OUTPUT_PATH", "/output/entry.txt")
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    with open(out, "w", encoding="utf-8") as f:
+        f.write(LINE)
+
+if __name__ == "__main__":
+    main()
